@@ -1,7 +1,8 @@
 #!/bin/bash
 # setup-timeshift.sh
 
-# install required packages
+# update the system & install required packages
+sudo apt update && sudo apt upgrade -y
 sudo apt install timeshift jq -y
 
 # Exit on error
